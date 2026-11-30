@@ -1,16 +1,32 @@
-## Hi there 👋
+Act as an expert GitHub profile designer. Create a complete, production-ready README.md for my GitHub profile repository.
 
-<!--
-**mukesh120408/mukesh120408** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Make it modern, aesthetic, centered, and visually stunning using Markdown + HTML.
 
-Here are some ideas to get you started:
+Include:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Responsive light/dark 39banner ()
+
+• Large centered title: "Hey there, I'm [YOUR_NAME]"
+
+• Animated typing text (readme-typing-svg)
+
+• Pink GitHub badges (followers, stars, views)
+
+• About Me section using an HTML table (65% text, 35% image)
+
+• Centered Tech Stack using Skill Icons
+
+• GitHub Streak + Activity Graph with a pink theme (#EF93C4, #F8BBD0, #FF69B4)
+
+• Contribution Snake section with a GitHub Action comment
+
+• Connect section with LinkedIn, X, Instagram, TikTok, YouTube & Email badges
+
+• Pink Capsule Render waving footer
+
+Requirements:
+- Premium layout
+- Perfect spacing
+- Fully centered
+- Replace everything with placeholders ([YOUR_NAME], [YOUR_USERNAME], etc.)
+- Output ONLY the README.md inside one Markdown code block.
